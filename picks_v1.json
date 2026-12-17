@@ -14,7 +14,7 @@
   {
     "stock_code": "025560",
     "corp_name": "미래산업",
-    "peg": 0.24,
+    "peg": 0.25,
     "health_score": 61.2
   },
   {
@@ -26,7 +26,7 @@
   {
     "stock_code": "000660",
     "corp_name": "SK하이닉스",
-    "peg": 0.17,
+    "peg": 0.18,
     "health_score": 55.6
   }
 ]
