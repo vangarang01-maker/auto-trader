@@ -6,6 +6,12 @@
     "health_score": 72.2
   },
   {
+    "stock_code": "026890",
+    "corp_name": "스틱인베스트먼트",
+    "peg": 0.36,
+    "health_score": 68.8
+  },
+  {
     "stock_code": "037270",
     "corp_name": "YG PLUS",
     "peg": 0.01,
@@ -22,11 +28,5 @@
     "corp_name": "수산세보틱스",
     "peg": 0.09,
     "health_score": 58.5
-  },
-  {
-    "stock_code": "000660",
-    "corp_name": "SK하이닉스",
-    "peg": 0.18,
-    "health_score": 55.6
   }
 ]
