@@ -2,19 +2,25 @@
   {
     "stock_code": "439260",
     "corp_name": "대한조선",
-    "peg": 0.13,
+    "peg": 0.12,
     "health_score": 72.2
+  },
+  {
+    "stock_code": "462870",
+    "corp_name": "시프트업",
+    "peg": 0.31,
+    "health_score": 69.8
   },
   {
     "stock_code": "026890",
     "corp_name": "스틱인베스트먼트",
-    "peg": 0.35,
-    "health_score": 69.0
+    "peg": 0.36,
+    "health_score": 68.7
   },
   {
     "stock_code": "009970",
     "corp_name": "영원무역홀딩스",
-    "peg": 0.3,
+    "peg": 0.31,
     "health_score": 63.4
   },
   {
@@ -22,11 +28,5 @@
     "corp_name": "YG PLUS",
     "peg": 0.01,
     "health_score": 63.2
-  },
-  {
-    "stock_code": "025560",
-    "corp_name": "미래산업",
-    "peg": 0.23,
-    "health_score": 60.4
   }
 ]
