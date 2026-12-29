@@ -8,25 +8,25 @@
   {
     "stock_code": "462870",
     "corp_name": "시프트업",
-    "peg": 0.31,
+    "peg": 0.3,
     "health_score": 69.8
   },
   {
     "stock_code": "026890",
     "corp_name": "스틱인베스트먼트",
-    "peg": 0.36,
-    "health_score": 68.7
+    "peg": 0.37,
+    "health_score": 68.5
   },
   {
     "stock_code": "009970",
     "corp_name": "영원무역홀딩스",
-    "peg": 0.31,
+    "peg": 0.3,
     "health_score": 63.4
   },
   {
     "stock_code": "037270",
     "corp_name": "YG PLUS",
     "peg": 0.01,
-    "health_score": 63.2
+    "health_score": 63.3
   }
 ]
